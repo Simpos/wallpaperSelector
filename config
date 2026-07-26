@@ -1,0 +1,13 @@
+# specify the color
+background-color = 0x18181818
+foreground-color = 0xffffffaa
+background-hover-color = 0x181818aa
+
+# specify the size of the window
+window-width = 800
+window-height = 600
+
+view-count = 5
+font-size = 20
+text-x-offset = 10
+ratio-img = 1.8
